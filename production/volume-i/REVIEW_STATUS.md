@@ -1,6 +1,6 @@
 # Volume I — production intake (30 December 2026)
 
-**Status: COMPLETE intake (15/15), staged for editorial review. Not approved or published.**
+**Status: 15/15 verified source files, published as the first Volume I gallery on 30 December 2026 at `/volume-i/`. On-image annotation review remains open.**
 
 Volume I covers five Michigan / Great Lakes species (UF-I-01 through UF-I-05), each with three registers: microscopy-inspired, original botanical, and cosmic.
 
@@ -13,6 +13,6 @@ Volume I covers five Michigan / Great Lakes species (UF-I-01 through UF-I-05), e
 
 **Editorial safeguard:** Do not overwrite `atlas/canonical/`, `atlas/archive/`, or `docs/index.html`. GitHub Pages already has a homepage under `docs/`. The future public Volume I gallery should use `docs/volume-i/` and be linked from the existing homepage.
 
-**Publication handoff:** The complete 15-image verified ZIP and contact sheet exist as separate conversation download files. **The 15 image binaries and gallery HTML have not been pushed to the repository**; this status update does not deploy the gallery. Upload `docs/volume-i/` together with all 15 image files before linking it publicly. Preserve original production records and verify Pages after deployment.
+**Publication record:** All 15 unchanged original image binaries were committed under `docs/volume-i/assets/volume-i/`, with their Git blob IDs verified against the complete source package. `docs/volume-i/index.html` provides the public gallery, linked from `docs/index.html`. Source package and verified manifest remain available as original conversation production artifacts.
 
-**Scope:** This is a verified production-intake record, not a claim of scientific microscopy, editorial approval, or a live site update.
+**Scope:** Public artistic release with transparent interpretation labels; not a claim of scientific microscopy, observational measurement, or scientific peer review.
