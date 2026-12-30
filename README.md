@@ -2,6 +2,10 @@
 
 ### A Botanical Atlas in the Wider Frame
 
+**Project site:** [Universal Flora — GitHub Pages](https://simple-minds-studios.github.io/universal-flora/)  
+**Studio:** [Simple Minds Studios](https://simplemindsstudios.com)  
+**Site identity and sharing metadata:** [Branding / favicon / Open Graph notes](docs/BRANDING.md)
+
 > **The plant remains botanically legible while the universe becomes habitat.**
 
 A project of [Simple Minds Studios](https://simplemindsstudios.com), exploring botanical structure across three distinct registers: **botanical illustration, microscopic interpretation, and cosmological translation**.
