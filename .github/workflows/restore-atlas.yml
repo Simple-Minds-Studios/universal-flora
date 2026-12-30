@@ -1,0 +1,28 @@
+name: Restore the canonical HTML atlases
+on:
+  push:
+    paths:
+      - 'atlas/source-parts/**'
+      - '.github/workflows/restore-atlas.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Reassemble the source atlases and verify their SHA-256 hashes
+        run: python3 scripts/restore_atlas.py
+      - name: Commit the restored HTML files and remove transport fragments
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add atlas/archive/universal_flora_state_edition_v1.html atlas/canonical/universal_flora_final_canonical.html
+          git rm -r atlas/source-parts
+          if ! git diff --cached --quiet; then
+            git commit -m "Restore both verified canonical Universal Flora HTML atlases"
+            git push origin HEAD:main
+          fi
